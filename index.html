@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>Resume Builder</title>
+
+</head>
+
+<body>
+
+    <main>
+        <header>
+            <h1>Resume Builder</h1>
+            <p>Create a modern and professional resume</p>
+        </header>
+
+        <section class="layout">
+
+            <!-- FORM SECTION -->
+            <article class="form-card">
+                <h2>Your Details</h2>
+                <form onsubmit="generateResume(event)">
+                    <div class="field">
+                        <input type="text" id="fullname" placeholder="Full Name" required>
+                    </div>
+                    <div class="field">
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+                    <div class="field">
+                        <input type="tel" id="phoneNumber" placeholder="Phone Number" required>
+                    </div>
+                    <div class="field">
+                        <input type="text" id="location" placeholder="Location" required>
+                    </div>
+                    <div class="field">
+                        <input type="text" id="summary" placeholder="Professional Summary" required>
+                    </div>
+                    <div class="field">
+                        <input type="text" id="skills" placeholder="Skills (comma separated)" required>
+                    </div>
+                    <div class="field">
+                        <input type="text" id="education" placeholder="Education" required>
+                    </div>
+                    <div class="field">
+                        <input type="text" id="experience" placeholder="Experience" required>
+                    </div>
+                    <button type="submit">Generate Resume</button>
+                </form>
+            </article>
+
+            <!-- PREVIEW SECTION -->
+            <article class="preview">
+                <header>
+                    <h2 id="d-Name">Your Name</h2>
+                    <p>
+                        <span id="d-Email">Email</span> |
+                        <span id="d-Phone">Phone</span> |
+                        <span id="d-Location">Location</span>
+                    </p>
+                </header>
+
+                <section class="resume-section">
+                    <h3>Summary</h3>
+                    <p id="d-Summary"></p>
+                </section>
+
+                <section class="resume-section">
+                    <h3>Skills</h3>
+                    <ul id="d-Skills"></ul>
+                </section>
+
+                <section class="resume-section">
+                    <h3>Education</h3>
+                    <p id="d-Education"></p>
+                </section>
+
+                <section class="resume-section">
+                    <h3>Experience</h3>
+                    <p id="d-Experience"></p>
+                </section>
+            </article>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
